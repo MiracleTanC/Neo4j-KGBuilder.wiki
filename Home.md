@@ -4,7 +4,14 @@ Welcome to the Neo4j wiki!
 ## 技术栈
 小工具是前台是基于vue + d3.js ,后台是springboot配合Neo4j.
 ## 演示
-![知识图谱构建小工具](http://file.miaoleyan.com/%E5%9B%BE%E8%B0%B1%E6%9E%84%E5%BB%BA.gif)
+实现的基本功能:
+1. 新增节点,添加连线,快速添加节点和关系
+2. 节点的颜色和大小可修改
+3. 节点和关系的编辑,删除
+![知识图谱构建小工具](http://file.miaoleyan.com/kg1.gif)
+![知识图谱构建小工具](http://file.miaoleyan.com/kg2.gif)
+![知识图谱构建小工具](http://file.miaoleyan.com/kg3.gif)
+![知识图谱构建小工具](http://file.miaoleyan.com/kg4.gif)
 ## 后续优化:
 1. 新建单节点,节点的位置能指定(或者和鼠标点下的位置一致)
 2. 做出的图谱能够导出成图片
