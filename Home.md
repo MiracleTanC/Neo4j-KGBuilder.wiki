@@ -11,6 +11,8 @@ Welcome to the Neo4j wiki!
 4. 导出成图片
 5. csv导入
 6. 导出csv
+
+
 ![知识图谱构建小工具](http://file.miaoleyan.com/kg1.gif)
 ![知识图谱构建小工具](http://file.miaoleyan.com/kg2.gif)
 ![知识图谱构建小工具](http://file.miaoleyan.com/kg3.gif)
